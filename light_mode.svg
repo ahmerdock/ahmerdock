@@ -68,7 +68,7 @@
   <text x="352" y="302" class="label">PostgreSQL, MongoDB, React Native, AWS, Docker</text>
 
   <text x="352" y="334" class="prompt">$ <tspan class="cmd">cat contact.txt</tspan></text>
-  <text x="352" y="356" class="label">email:     <tspan class="value">contact.ahmerdock@gmail.com</tspan></text>
+  <text x="352" y="356" class="label">email:     <tspan class="value">contact@ahmerdock.com</tspan></text>
   <text x="352" y="376" class="label">linkedin:  <tspan class="value">linkedin.com/in/ahmerdock</tspan></text>
   <text x="352" y="396" class="label">portfolio: <tspan class="value">ahmerdock.com</tspan></text>
 
